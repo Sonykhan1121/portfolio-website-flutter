@@ -3,8 +3,8 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"index.html": "c91e8c1213d25006aa06ac22d7ff0f68",
-"/": "c91e8c1213d25006aa06ac22d7ff0f68",
+const RESOURCES = {"index.html": "5eb4e9d8ea99c85c74599a137abb96ec",
+"/": "5eb4e9d8ea99c85c74599a137abb96ec",
 "manifest.json": "e249c096c55acbe7104ba8be19ccd7df",
 "version.json": "6c9c33a00862dd1e5b5e7f4bc4d6f9e7",
 "flutter.js": "76f08d47ff9f5715220992f993002504",
@@ -155,7 +155,7 @@ const RESOURCES = {"index.html": "c91e8c1213d25006aa06ac22d7ff0f68",
 "canvaskit/skwasm.wasm": "f0dfd99007f989368db17c9abeed5a49",
 "canvaskit/canvaskit.wasm": "efeeba7dcc952dae57870d4df3111fad",
 "favicon.png": "5dcef449791fa27946b3d35ad8803796",
-"flutter_bootstrap.js": "56b7ecabcda55d327cea8acabfbbf512",
+"flutter_bootstrap.js": "b9e0856babff565a2ba8d699d661dce3",
 "main.dart.js": "6c31be68220789c9076c8cad5f9d0e8f"};
 // The application shell files that are downloaded before a service worker can
 // start.
